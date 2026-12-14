@@ -1,0 +1,16 @@
+# dsh-session-branch-tree — bundle patch
+#
+# 条目本身不含 config：宿主半边（index.js）的行为是固定的，
+# 只注册一条轮数统计路由，没有可调参数。
+#
+# 宿主半边为什么存在、以及它解决什么问题，见 index.js 文件头：
+#   - 让 Loader 建出 entry.fiber，否则 client.js 不会被加进页面 graph；
+#   - 提供 GET|POST /plugins/dsh-session-branch-tree/turns，
+#     直接读会话日志数 turn/end，补上客户端懒加载投影拿不到的轮数。
+#
+# ⚠️ name 必须与 package.json 的 name 完全一致，否则装上了但插件不激活。
+
+- insert:
+    - id: session-branch
+      name: dsh-session-branch-tree
+      config: {}

@@ -1,0 +1,50 @@
+{
+  "meta": {
+    "title": "会话分支管理",
+    "description": "在 workspace 行上打开分支弹框：按 fork 血缘把会话排成树，显示创建日期、最后更新（相对时间）与轮数；支持重命名、分叉、归档，并按归档状态筛选。宿主半边只读会话日志统计轮数与创建时间，不修改任何 dsh 数据。"
+  },
+  "title": "分支管理",
+  "entry": "分支管理",
+  "search": "搜索分支…",
+  "filter": {
+    "button": "筛选会话",
+    "hide": "隐藏已归档",
+    "all": "全部对话（显示已归档）",
+    "only": "仅显示已归档",
+    "active": "筛选：{label}"
+  },
+  "tabs": {
+    "all": "全部",
+    "confirmed": "已确认",
+    "pending": "待补血缘"
+  },
+  "lineage": {
+    "official": "官方",
+    "recorded": "记录",
+    "none": "未关联",
+    "root": "根"
+  },
+  "menu": {
+    "rename": "重命名",
+    "fork": "分叉会话",
+    "copyId": "复制 Session ID",
+    "openInApp": "切换到该对话",
+    "archive": "归档会话",
+    "unarchive": "取消归档"
+  },
+  "rename": {
+    "placeholder": "输入新标题…",
+    "saving": "保存中…",
+    "hint": "Enter 确认 · Esc 取消",
+    "empty": "标题不能为空",
+    "unsupported": "当前 DSH 版本不支持重命名"
+  },
+  "state": {
+    "empty": "这个工作区还没有分叉的会话。",
+    "noMatch": "没有匹配的分支。",
+    "noArchived": "这个工作区没有已归档的会话。",
+    "allArchived": "全部会话都已归档，从右侧筛选里切到「全部对话」看看。"
+  },
+  "hint": "单击选中 · 双击切换 · 右键更多",
+  "summary": "{total} 个会话 · 最深 {depth} 层"
+}

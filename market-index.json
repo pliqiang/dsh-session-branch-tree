@@ -1,0 +1,86 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Local dsh plugins",
+    "zh": "本地 dsh 插件"
+  },
+  "description": {
+    "en": "Hand-built DeepSeek Harness plugins published from a local checkout.",
+    "zh": "从本地工作区发布的自制 DeepSeek Harness 插件。"
+  },
+  "metadata": {
+    "categories": {
+      "session": {
+        "title": { "en": "Sessions", "zh": "会话" }
+      },
+      "ui": {
+        "title": { "en": "Interface", "zh": "界面" }
+      }
+    },
+    "labels": {
+      "fork": {
+        "title": { "en": "Fork", "zh": "分叉" }
+      },
+      "lineage": {
+        "title": { "en": "Lineage", "zh": "血缘" }
+      },
+      "sidebar": {
+        "title": { "en": "Sidebar", "zh": "侧栏" }
+      }
+    },
+    "sortKeys": {
+      "added": {
+        "title": { "en": "Recently added", "zh": "最新加入" },
+        "order": "desc"
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-session-branch-tree",
+      "title": {
+        "en": "Session branches",
+        "zh": "会话分支树"
+      },
+      "description": {
+        "en": "Opens a branch dialog from a workspace row: lays sessions out as a fork tree with creation date, relative last update and turn count. Supports rename, fork, archive, and an archive filter. The host half only reads session logs to count turns and creation time; it changes no dsh data.",
+        "zh": "在 workspace 行上打开分支弹框：按 fork 血缘把会话排成树，显示创建日期、最后更新（相对时间）与轮数；支持重命名、分叉、归档，并按归档状态筛选。宿主半边只读会话日志统计轮数与创建时间，不修改任何 dsh 数据。"
+      },
+      "icon": "icon.svg",
+      "author": "penglq",
+      "homepage": "https://github.com/penglq/dsh-session-branch-tree#readme",
+      "repository": {
+        "url": "https://github.com/penglq/dsh-session-branch-tree"
+      },
+      "metadata": {
+        "category": "session",
+        "keywords": [
+          "dsh",
+          "dsh-plugin",
+          "session",
+          "fork",
+          "lineage",
+          "branch",
+          "tree",
+          "sidebar"
+        ],
+        "labels": ["fork", "lineage", "sidebar"],
+        "sortKeys": {
+          "added": 1764408240
+        }
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1764408240,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0"
+          }
+        }
+      ]
+    }
+  ]
+}

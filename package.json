@@ -1,0 +1,68 @@
+{
+  "name": "dsh-session-branch-tree",
+  "version": "0.3.5",
+  "description": "会话分支树弹框：从 workspace 行打开，按 fork 血缘排成树。父子关系唯一入口为本地文件 ~/.dsh/session-branch-tree/lineage.json（首启扫描生成，11 月后桌面会话经种子前缀继承还原），fork 修改只写该文件。0.3.5 起：树线用 treeColumnX 统一口径（折角与竖线共用同一函数，杜绝错列断线）；L6 及更深与 L0–L5 同阶梯（每层 +24px）；叶子行不再保留箭头空占位；弹框右缘可拖拽调宽并把宽度记进 localStorage（只增长标题区）。0.3.4 的扫描提速（只解首帧 + 免 JSON.parse + 并发）保持不变。不改 dsh 源码。",
+  "type": "module",
+  "license": "MIT",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "icon": "./icon.svg",
+  "author": "penglq",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/penglq/dsh-session-branch-tree.git"
+  },
+  "homepage": "https://github.com/penglq/dsh-session-branch-tree#readme",
+  "bugs": {
+    "url": "https://github.com/penglq/dsh-session-branch-tree/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "session",
+    "branch",
+    "fork",
+    "lineage",
+    "sidebar"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-primitives",
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-ui-workspace",
+        "@deepseek-ai/dsh-api-session-controller",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-store"
+      ]
+    }
+  }
+}

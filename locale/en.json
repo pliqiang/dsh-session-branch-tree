@@ -1,0 +1,50 @@
+{
+  "meta": {
+    "title": "Session branches",
+    "description": "Opens a branch dialog from a workspace row: lays sessions out as a fork tree with creation date, relative last update and turn count. Supports rename, fork, archive, and an archive filter. The host half only reads session logs to count turns and creation time; it changes no dsh data."
+  },
+  "title": "Branches",
+  "entry": "Branches",
+  "search": "Search branches…",
+  "filter": {
+    "button": "Filter sessions",
+    "hide": "Hide archived",
+    "all": "All conversations (show archived)",
+    "only": "Archived only",
+    "active": "Filter: {label}"
+  },
+  "tabs": {
+    "all": "All",
+    "confirmed": "Confirmed",
+    "pending": "Needs lineage"
+  },
+  "lineage": {
+    "official": "official",
+    "recorded": "recorded",
+    "none": "unlinked",
+    "root": "root"
+  },
+  "menu": {
+    "rename": "Rename",
+    "fork": "Fork session",
+    "copyId": "Copy Session ID",
+    "openInApp": "Switch to this conversation",
+    "archive": "Archive session",
+    "unarchive": "Unarchive session"
+  },
+  "rename": {
+    "placeholder": "New title…",
+    "saving": "Saving…",
+    "hint": "Enter to confirm · Esc to cancel",
+    "empty": "Title cannot be empty",
+    "unsupported": "This dsh version has no rename API"
+  },
+  "state": {
+    "empty": "No forked sessions in this workspace yet.",
+    "noMatch": "No matching branches.",
+    "noArchived": "No archived sessions in this workspace.",
+    "allArchived": "Every session is archived — switch the filter to “All conversations”."
+  },
+  "hint": "Click to select · double-click to switch · right-click for more",
+  "summary": "{total} sessions · deepest {depth}"
+}
