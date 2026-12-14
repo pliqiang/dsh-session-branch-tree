@@ -1,7 +1,8 @@
 {
   "meta": {
     "title": "Session branches",
-    "description": "Opens a branch dialog from a workspace row: lays sessions out as a fork tree with creation date, relative last update and turn count. Supports rename, fork, archive, and an archive filter. The host half only reads session logs to count turns and creation time; it changes no dsh data."
+    "description": "Opens a branch dialog from a workspace row: lays sessions out as a fork tree with creation date, relative last update and turn count. Supports rename, fork, archive, and an archive filter. The host half only reads session logs to count turns and creation time; it changes no dsh data.",
+    "detail": "docs/DETAIL.md"
   },
   "title": "Branches",
   "entry": "Branches",

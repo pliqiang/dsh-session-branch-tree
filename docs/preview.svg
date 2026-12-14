@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img">
+  <title>dsh-session-branch-tree</title>
+  <g fill="none" stroke="#8a8f98" stroke-opacity="0.4" stroke-width="1.5">
+    <rect x="32" y="26" width="576" height="248" rx="12"/>
+  </g>
+  <g fill="#8a8f98" fill-opacity="0.25">
+    <rect x="56" y="42" width="24" height="12" rx="4"/>
+    <rect x="90" y="42" width="24" height="12" rx="4"/>
+    <rect x="124" y="42" width="24" height="12" rx="4"/>
+  </g>
+  <g fill="#5b8def" fill-opacity="0.5">
+    <rect x="56" y="41" width="10" height="14" rx="3"/>
+  </g>
+  <g fill="none" stroke="#8a8f98" stroke-opacity="0.22" stroke-width="1.5">
+    <path d="M56 72 H 584"/>
+  </g>
+  <g fill="none" stroke="#8a8f98" stroke-opacity="0.5" stroke-width="1.5">
+    <path d="M84 92 V 244"/>
+    <path d="M84 128 H 104"/>
+    <path d="M84 172 H 104"/>
+    <path d="M128 108 V 188"/>
+    <path d="M128 148 H 148"/>
+    <path d="M128 188 H 148"/>
+  </g>
+  <g>
+    <rect x="60" y="80" width="14" height="14" rx="4" fill="#5b8def" fill-opacity="0.75"/>
+    <rect x="104" y="116" width="14" height="14" rx="4" fill="#5b8def" fill-opacity="0.55"/>
+    <rect x="148" y="136" width="14" height="14" rx="4" fill="#8a8f98" fill-opacity="0.45"/>
+    <rect x="148" y="176" width="14" height="14" rx="4" fill="#8a8f98" fill-opacity="0.45"/>
+    <rect x="104" y="160" width="14" height="14" rx="4" fill="#5b8def" fill-opacity="0.55"/>
+  </g>
+  <g fill="#8a8f98" fill-opacity="0.5">
+    <rect x="174" y="84" width="204" height="7" rx="3"/>
+    <rect x="174" y="120" width="168" height="7" rx="3"/>
+    <rect x="218" y="140" width="148" height="7" rx="3"/>
+    <rect x="218" y="180" width="120" height="7" rx="3"/>
+    <rect x="174" y="164" width="184" height="7" rx="3"/>
+  </g>
+  <g fill="#8a8f98" fill-opacity="0.32">
+    <rect x="500" y="84" width="46" height="7" rx="3"/>
+    <rect x="500" y="120" width="46" height="7" rx="3"/>
+    <rect x="500" y="140" width="46" height="7" rx="3"/>
+    <rect x="500" y="180" width="46" height="7" rx="3"/>
+    <rect x="500" y="164" width="46" height="7" rx="3"/>
+    <rect x="556" y="84" width="28" height="7" rx="3"/>
+    <rect x="556" y="120" width="28" height="7" rx="3"/>
+    <rect x="556" y="140" width="28" height="7" rx="3"/>
+    <rect x="556" y="180" width="28" height="7" rx="3"/>
+    <rect x="556" y="164" width="28" height="7" rx="3"/>
+  </g>
+  <g fill="none" stroke="#8a8f98" stroke-opacity="0.22" stroke-width="1.5">
+    <path d="M56 218 H 584"/>
+  </g>
+  <g fill="#8a8f98" fill-opacity="0.25">
+    <rect x="56" y="232" width="96" height="20" rx="7"/>
+    <rect x="166" y="232" width="60" height="20" rx="7"/>
+    <rect x="240" y="232" width="60" height="20" rx="7"/>
+  </g>
+  <g fill="#5b8def" fill-opacity="0.55">
+    <rect x="496" y="232" width="88" height="20" rx="7"/>
+  </g>
+</svg>
